@@ -1,0 +1,87 @@
+{
+  "common": {
+    "continue": "Devam",
+    "skip": "Geç",
+    "back": "Geri",
+    "next": "İleri",
+    "done": "Tamam",
+    "loading": "Yükleniyor...",
+    "error": "Bir hata oluştu",
+    "retry": "Tekrar dene"
+  },
+  "onboarding": {
+    "welcome_title": "LexTech Brasil'e Hoş Geldiniz",
+    "welcome_subtitle": "Profesyonel yolculuğunuz için Brezilya Hukuk Portekizcesini öğrenin",
+    "name_placeholder": "Adınız",
+    "email_placeholder": "İş e-postası",
+    "goal_title": "Günlük öğrenme hedefinizi belirleyin",
+    "goal_subtitle": "Tutarlılık yoğunluğu geçer — gerçekçi bir hedef seçin",
+    "goal_5": "5 dk/gün — Hafif",
+    "goal_10": "10 dk/gün — Standart",
+    "goal_15": "15 dk/gün — Yoğun",
+    "start_button": "Öğrenmeye Başla",
+    "magic_link_sent": "Giriş bağlantısı için e-postanızı kontrol edin",
+    "signing_in": "Giriş yapılıyor..."
+  },
+  "home": {
+    "streak_days": "{{count}} günlük seri",
+    "daily_goal": "Günlük hedef",
+    "minutes_of": "{{current}} / {{goal}} dk",
+    "continue_learning": "Öğrenmeye Devam Et",
+    "terms_mastered": "{{count}} terim öğrenildi",
+    "next_achievement": "Sonraki başarı: {{count}} terim daha",
+    "start_today": "Bugünkü Dersi Başlat",
+    "good_morning": "Günaydın, {{name}}!",
+    "good_afternoon": "İyi günler, {{name}}!",
+    "good_evening": "İyi akşamlar, {{name}}!"
+  },
+  "modules": {
+    "title": "Öğrenme Modülleri",
+    "locked": "Kilitli",
+    "unlock_at": "Seviye {{level}}'de açılır",
+    "progress": "{{completed}} / {{total}} terim",
+    "start": "Modülü Başlat",
+    "continue": "Devam Et",
+    "completed": "Tamamlandı ✓"
+  },
+  "flashcard": {
+    "know": "Biliyorum",
+    "dont_know": "Bilmiyorum",
+    "flip_hint": "Çeviriyi görmek için dokun",
+    "progress": "{{current}} / {{total}}",
+    "session_complete": "Oturum Tamamlandı!",
+    "xp_earned": "+{{xp}} XP kazanıldı",
+    "correct_count": "{{count}} doğru",
+    "streak_bonus": "Seri bonusu!",
+    "keep_going": "Devam et!",
+    "tap_to_continue": "Devam etmek için dokun",
+    "example": "Örnek"
+  },
+  "conversation": {
+    "title": "Konuşma Pratiği",
+    "choose_response": "Yanıtınızı seçin:",
+    "correct": "Doğru!",
+    "incorrect": "Tam değil",
+    "partial": "Kısmen doğru",
+    "next_turn": "İleri",
+    "scenario_complete": "Senaryo Tamamlandı!"
+  },
+  "profile": {
+    "title": "Profil",
+    "level": "Seviye {{level}}",
+    "xp_to_next": "Seviye {{next}} için {{xp}} XP",
+    "streak": "Günlük Seri",
+    "total_terms": "Öğrenilen Terimler",
+    "achievements": "Başarılar",
+    "settings": "Ayarlar",
+    "sign_out": "Çıkış Yap"
+  },
+  "achievements": {
+    "unlocked": "Başarı Açıldı!",
+    "progress": "{{current}} / {{total}}"
+  },
+  "notifications": {
+    "streak_reminder": "🔥 {{count}} günlük serinizi koruyun! Çalışmak için uygulamayı açın.",
+    "streak_danger": "⚠️ {{count}} günlük seriniz tehlikede! Gece yarısından önce çalışın."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "LexTech Brasil",
+    "slug": "lextech-brasil",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "lextech",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1B4F72"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lextech.brasil",
+      "infoPlist": {
+        "NSUserTrackingUsageDescription": "This identifier will be used to deliver personalized learning content."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1B4F72",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.lextech.brasil",
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "spa",
+      "bundler": "metro",
+      "name": "LexTech Brasil",
+      "shortName": "LexTech",
+      "description": "Brazilian Legal Portuguese for Legal Engineers",
+      "themeColor": "#1B4F72",
+      "backgroundColor": "#ffffff"
+    },
+    "plugins": [
+      ["expo-router", { "root": "src/app" }],
+      [
+        "expo-notifications",
+        {
+          "color": "#1B4F72"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

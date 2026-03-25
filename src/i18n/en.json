@@ -1,0 +1,88 @@
+{
+  "common": {
+    "continue": "Continue",
+    "skip": "Skip",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry"
+  },
+  "onboarding": {
+    "welcome_title": "Welcome to LexTech Brasil",
+    "welcome_subtitle": "Master Brazilian Legal Portuguese for your professional journey",
+    "name_placeholder": "Your name",
+    "email_placeholder": "Work email",
+    "goal_title": "Set your daily learning goal",
+    "goal_subtitle": "Consistency beats intensity — pick a realistic target",
+    "goal_5": "5 min/day — Light",
+    "goal_10": "10 min/day — Standard",
+    "goal_15": "15 min/day — Intensive",
+    "start_button": "Start Learning",
+    "magic_link_sent": "Check your email for a sign-in link",
+    "signing_in": "Signing you in..."
+  },
+  "home": {
+    "streak_days": "{{count}} day streak",
+    "streak_days_plural": "{{count}} day streak",
+    "daily_goal": "Daily goal",
+    "minutes_of": "{{current}} / {{goal}} min",
+    "continue_learning": "Continue Learning",
+    "terms_mastered": "{{count}} terms mastered",
+    "next_achievement": "Next achievement: {{count}} more",
+    "start_today": "Start Today's Lesson",
+    "good_morning": "Good morning, {{name}}!",
+    "good_afternoon": "Good afternoon, {{name}}!",
+    "good_evening": "Good evening, {{name}}!"
+  },
+  "modules": {
+    "title": "Learning Modules",
+    "locked": "Locked",
+    "unlock_at": "Unlocks at Level {{level}}",
+    "progress": "{{completed}} / {{total}} terms",
+    "start": "Start Module",
+    "continue": "Continue",
+    "completed": "Completed ✓"
+  },
+  "flashcard": {
+    "know": "I know this",
+    "dont_know": "Don't know",
+    "flip_hint": "Tap to reveal translation",
+    "progress": "{{current}} of {{total}}",
+    "session_complete": "Session Complete!",
+    "xp_earned": "+{{xp}} XP earned",
+    "correct_count": "{{count}} correct",
+    "streak_bonus": "Streak bonus!",
+    "keep_going": "Keep going!",
+    "tap_to_continue": "Tap to continue",
+    "example": "Example"
+  },
+  "conversation": {
+    "title": "Practice Conversation",
+    "choose_response": "Choose your response:",
+    "correct": "Correct!",
+    "incorrect": "Not quite right",
+    "partial": "Partially correct",
+    "next_turn": "Next",
+    "scenario_complete": "Scenario Complete!"
+  },
+  "profile": {
+    "title": "Profile",
+    "level": "Level {{level}}",
+    "xp_to_next": "{{xp}} XP to Level {{next}}",
+    "streak": "Day Streak",
+    "total_terms": "Terms Learned",
+    "achievements": "Achievements",
+    "settings": "Settings",
+    "sign_out": "Sign Out"
+  },
+  "achievements": {
+    "unlocked": "Achievement Unlocked!",
+    "progress": "{{current}} / {{total}}"
+  },
+  "notifications": {
+    "streak_reminder": "🔥 Keep your {{count}}-day streak alive! Open the app to study.",
+    "streak_danger": "⚠️ Your {{count}}-day streak is at risk! Study before midnight."
+  }
+}

@@ -1,0 +1,187 @@
+// ─── Levels ───────────────────────────────────────────────────────────────────
+export const LEVELS = [
+  { level: 1, title_pt: 'Estagiário', title_en: 'Intern', xp_required: 0 },
+  { level: 2, title_pt: 'Analista Júnior', title_en: 'Junior Analyst', xp_required: 500 },
+  { level: 3, title_pt: 'Analista Pleno', title_en: 'Mid Analyst', xp_required: 1500 },
+  { level: 4, title_pt: 'Analista Sênior', title_en: 'Senior Analyst', xp_required: 3500 },
+  { level: 5, title_pt: 'Coordenador Legal Tech', title_en: 'Legal Tech Lead', xp_required: 7000 },
+  { level: 6, title_pt: 'Gerente de Operações', title_en: 'Operations Manager', xp_required: 12000 },
+  { level: 7, title_pt: 'Diretor Jurídico', title_en: 'Legal Director', xp_required: 20000 },
+  { level: 8, title_pt: 'Sócio', title_en: 'Partner', xp_required: 35000 },
+] as const;
+
+// ─── XP Values ────────────────────────────────────────────────────────────────
+export const XP_VALUES = {
+  FLASHCARD_CORRECT: 10,
+  FLASHCARD_STREAK_BONUS: 25,
+  LESSON_COMPLETED: 50,
+  CONVERSATION_SESSION: 75,
+  DOCUMENT_EXERCISE: 100,
+  DAILY_GOAL_BONUS: 50,
+  PERFECT_WEEK_BONUS: 200,
+} as const;
+
+// ─── App Config ───────────────────────────────────────────────────────────────
+export const APP_CONFIG = {
+  CARDS_PER_SESSION: 10,
+  STREAK_RESET_HOUR: 0, // midnight local time
+  REMINDER_HOUR: 19,    // 7pm
+  STREAK_ALERT_HOUR: 20, // 8pm
+  STREAK_FREEZES_PER_WEEK: 1,
+  DAILY_GOALS: [5, 10, 15],
+} as const;
+
+// ─── Colors ───────────────────────────────────────────────────────────────────
+export const COLORS = {
+  primary: '#1B4F72',
+  primaryLight: '#2980B9',
+  success: '#27AE60',
+  danger: '#E74C3C',
+  warning: '#F39C12',
+  streak: '#FF6B35',
+  gold: '#F1C40F',
+  background: '#F8F9FA',
+  card: '#FFFFFF',
+  text: '#2C3E50',
+  textSecondary: '#7F8C8D',
+  border: '#E0E0E0',
+} as const;
+
+export const MODULE_COLORS = {
+  lgpd: '#8E44AD',
+  processo: '#1B4F72',
+  recursos: '#2980B9',
+  contratos: '#27AE60',
+  trabalho: '#E67E22',
+  legal_tech: '#16A085',
+  partes: '#2C3E50',
+  tipos_acao: '#C0392B',
+  execucao: '#7F8C8D',
+  tutelas: '#8E44AD',
+  latin: '#6C3483',
+} as const;
+
+// ─── Module Definitions ───────────────────────────────────────────────────────
+export const MODULE_DEFINITIONS = [
+  {
+    id: 'lgpd',
+    title_pt: 'LGPD & Privacidade',
+    title_en: 'LGPD & Data Privacy',
+    description: 'Lei Geral de Proteção de Dados',
+    icon: '🛡️',
+    color: MODULE_COLORS.lgpd,
+    order: 1,
+    unlock_level: 1,
+    is_locked: false,
+  },
+  {
+    id: 'processo',
+    title_pt: 'Processo Civil',
+    title_en: 'Civil Procedure',
+    description: 'Procedimentos e termos processuais',
+    icon: '⚖️',
+    color: MODULE_COLORS.processo,
+    order: 2,
+    unlock_level: 2,
+    is_locked: true,
+  },
+  {
+    id: 'recursos',
+    title_pt: 'Recursos',
+    title_en: 'Appeals',
+    description: 'Sistema recursal brasileiro',
+    icon: '📋',
+    color: MODULE_COLORS.recursos,
+    order: 3,
+    unlock_level: 3,
+    is_locked: true,
+  },
+  {
+    id: 'contratos',
+    title_pt: 'Contratos',
+    title_en: 'Contracts',
+    description: 'Direito contratual e cláusulas',
+    icon: '📝',
+    color: MODULE_COLORS.contratos,
+    order: 4,
+    unlock_level: 3,
+    is_locked: true,
+  },
+  {
+    id: 'trabalho',
+    title_pt: 'Direito do Trabalho',
+    title_en: 'Labor Law',
+    description: 'CLT, FGTS e relações de trabalho',
+    icon: '👷',
+    color: MODULE_COLORS.trabalho,
+    order: 5,
+    unlock_level: 4,
+    is_locked: true,
+  },
+  {
+    id: 'legal_tech',
+    title_pt: 'Legal Tech & PJe',
+    title_en: 'Legal Tech & PJe',
+    description: 'Sistemas eletrônicos judiciais',
+    icon: '🏛️',
+    color: MODULE_COLORS.legal_tech,
+    order: 6,
+    unlock_level: 4,
+    is_locked: true,
+  },
+  {
+    id: 'partes',
+    title_pt: 'Partes e Sujeitos',
+    title_en: 'Parties & Actors',
+    description: 'Quem é quem no processo judicial',
+    icon: '👨‍⚖️',
+    color: MODULE_COLORS.partes,
+    order: 7,
+    unlock_level: 5,
+    is_locked: true,
+  },
+  {
+    id: 'tipos_acao',
+    title_pt: 'Tipos de Ação',
+    title_en: 'Types of Action',
+    description: 'MS, HC, Ação Civil Pública e mais',
+    icon: '📁',
+    color: MODULE_COLORS.tipos_acao,
+    order: 8,
+    unlock_level: 5,
+    is_locked: true,
+  },
+  {
+    id: 'execucao',
+    title_pt: 'Execução',
+    title_en: 'Enforcement',
+    description: 'Penhora, leilão e cumprimento',
+    icon: '🔨',
+    color: MODULE_COLORS.execucao,
+    order: 9,
+    unlock_level: 6,
+    is_locked: true,
+  },
+  {
+    id: 'tutelas',
+    title_pt: 'Tutelas Urgentes',
+    title_en: 'Urgent Measures',
+    description: 'Liminares e medidas cautelares',
+    icon: '⚡',
+    color: MODULE_COLORS.tutelas,
+    order: 10,
+    unlock_level: 6,
+    is_locked: true,
+  },
+  {
+    id: 'latin',
+    title_pt: 'Expressões Latinas',
+    title_en: 'Latin Expressions',
+    description: 'Latim no direito brasileiro',
+    icon: '🏛️',
+    color: MODULE_COLORS.latin,
+    order: 11,
+    unlock_level: 7,
+    is_locked: true,
+  },
+] as const;
